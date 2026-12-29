@@ -20,4 +20,11 @@ export class StudentSampleComponent {
     '123 Main Street, Cityville'
   );
 
+
+  logStudentAttributes():void{
+
+    this.student.logAttributes();
+
+  }
+
 }

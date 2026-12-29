@@ -1,0 +1,25 @@
+<div *ngIf="teachers.length > 0; else noTeachers">
+
+    <div *ngFor="let teacher of teachers" class="teacher-card">
+
+        <p>Full Name: {{teacher.fullName}}</p>
+
+        <div *ngIf="showDetails">
+            <p>Teacher ID: {{teacher.teacherId}}</p>
+            <p>Subject: {{teacher.subject}}</p>
+            <p>Contact Number: {{teacher.contactNumber}}</p>
+            <p>Email: {{teacher.email}}</p>
+            <p>Years of Experience: {{teacher.yearsOfExperience}}</p>
+        </div>
+
+    </div>
+
+    <button (click)="toggleDetails()">
+        {{buttonName}}
+    </button>
+
+</div>
+
+<ng-template #noTeachers>
+    <p class="no-teachers">No teachers available.</p>
+</ng-template>
