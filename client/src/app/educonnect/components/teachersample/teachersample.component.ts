@@ -1,11 +1,13 @@
 import {Component} from '@angular/core';
 import { Teacher } from '../../models/Teacher';
 import { CommonModule } from '@angular/common';
+import { UpperCasePipe,LowerCasePipe,TitleCasePipe,DecimalPipe } from '@angular/common';
 
 
 @Component({
     selector : 'app-teachersample',
     standalone :true,
+    imports: [CommonModule],
     templateUrl: './teachersample.component.html',
     styleUrls:['./teachersample.component.scss']
 
