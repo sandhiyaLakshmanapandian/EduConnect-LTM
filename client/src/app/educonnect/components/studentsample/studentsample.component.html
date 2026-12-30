@@ -1,0 +1,10 @@
+<h2>Student Details</h2>
+
+<p>Student ID: {{ student.studentId }}</p>
+<p>Name: {{ student.fullName }}</p>
+<p>Date Of Birth: {{ student.dateOfBirth | date:'yyyy-MM-dd' }}</p>
+<p>Contact Number: {{ student.contactNumber }}</p>
+<p>Email: {{ student.email }}</p>
+<p>Address: {{ student.address }}</p>
+
+<button (click) = "logStudentAttributes()">Click me to log</button>

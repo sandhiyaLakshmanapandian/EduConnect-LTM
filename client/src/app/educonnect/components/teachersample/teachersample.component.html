@@ -1,0 +1,10 @@
+<h2>Teacher Details</h2>
+<div>
+     <p>Teacher ID: {{teacher.teacherId | number}}</p> 
+     <p> Name: {{teacher.fullName | titlecase}}</p>
+     <p> ContactNumber:{{teacher.contactNumber}}</p>
+     <p>Email: {{teacher.email|lowercase}}</p>
+    <p> Subject: {{teacher.subject  |uppercase}} </p>
+     <p>Years of Experience: {{teacher.yearsOfExperience  | number}}</p> 
+     <button  (click) = "logTeacherAttributes()"></button>
+</div>
